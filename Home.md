@@ -9,7 +9,7 @@ If you don't want to install ROSE from scratch, you can try to use the virtual m
 
 # Downloading ROSE
 
-ROSE is distributed under a modified BSD license. The ROSE team at Lawrence Livermore National Laboratory makes two kinds of public source releases both as Git repositories.
+ROSE is distributed under a [**modified BSD license**](http://rosecompiler.org/ROSE_HTML_Reference/group__license.html). The ROSE team at Lawrence Livermore National Laboratory makes two kinds of public source releases both as Git repositories.
 
 * **Development Branch (recommended)**: The development "Level-1" releases occur on the "master" branch of [http://rosecompiler.org/ROSE_HTML_Reference/group__license.html](http://rosecompiler.org/ROSE_HTML_Reference/group__license.html). These releases undergo a limited amount of testing and are intended for those users that require the latest bleeding edge versions and aren't afraid to get their hands dirty in source code. The "limited" testing includes running more than 50,000 tests on numerous operating systems and backend compilers for approximately three hours.
 * **Release Candidate**: Once every few weeks the development release goes through a more extensive testing process and a "Level-2" release is pushed to the "master" branch of [https://github.com/rose-compiler/rose-develop](https://github.com/rose-compiler/rose-develop) if all tests pass. In general, bug fixes are not backported from the Level-1 release to Level-2.
