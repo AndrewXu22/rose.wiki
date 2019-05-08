@@ -154,7 +154,6 @@ If you're interested in source code analysis or source-to-source translation, re
 
 This page is generated from $ROSE/docs/Rose/Installation/100_Installation.dox
 
-Collaboration diagram for installing ROSE:
+[Collaboration diagram for installing ROSE](http://rosecompiler.org/ROSE_HTML_Reference/group__software__dependencies.html)
 
-![](http://rosecompiler.org/ROSE_HTML_Reference/group__installation.png)
 
