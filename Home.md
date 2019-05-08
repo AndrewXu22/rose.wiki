@@ -2,6 +2,7 @@
 
 How to install ROSE from source code.
 
+
 # Virtual Machine Images
 
 If you don't want to install ROSE from scratch, you can try to use the virtual machine image with ROSE installed. See more at [https://en.wikibooks.org/wiki/ROSE_Compiler_Framework/Virtual_Machine_Image](https://en.wikibooks.org/wiki/ROSE_Compiler_Framework/Virtual_Machine_Image)
@@ -91,7 +92,7 @@ If you desire to configure ROSE with GNU autotools instead of CMake, follow thes
 
 The following command lines are usually used to install rose on RedHat 7 systems:
 
-~~~~
+```html
 JAVA_PATH=/nfs/casc/overture/ROSE/opt/rhel7/x86_64/java/jdk/1.8.0_131
 BOOST_ROOT=/nfs/casc/overture/ROSE/opt/rhel7/x86_64/boost/1_60_0/gcc/4.9.3
 export LD_LIBRARY_PATH="$BOOST_ROOT/lib:$LD_LIBRARY_PATH"
@@ -104,11 +105,11 @@ cd buildrose
 ../rose-develop/configure --prefix=$HOME/my-rose-installation --enable-languages=c,c++ --with-boost=$BOOST_ROOT --with-java=$JAVA_PATH
 make rose-core -j32
 make install-core -j32
-~~~~
+```
 
 The following command lines show how to install rose-develop on Ubuntu 18.04 systems:
 
-~~~~
+```son
 sudo apt-get update
 sudo apt-get install git wget build-essential libtool flex bison python3-dev unzip perl-doc doxygen texlive libboost-all-dev gdb gcc g++ gfortran autoconf automake libxml2-dev libdwarf-dev graphviz openjdk-8-jdk-headless openjdk-8-jre-headless
 git clone https://github.com/rose-compiler/rose-develop
@@ -120,7 +121,7 @@ cd buildrose/
 ../rose-develop/configure --prefix=/home/demo/opt/rose-inst --enable-edg_version=4.12 --with-boost-libdir=/usr/lib/x86_64-linux-gnu --with-boost=/usr
 make rose-core -j4
 make install-core -j4
-~~~~
+```
 
 ## Configuring and building with CMake
 
@@ -129,14 +130,14 @@ If you desire to configure ROSE with CMake instead of GNU autotools, Follow thes
 * Create a new directory that will serve as the build area. The following steps use "$ROSE_BLD" to indicate this directory. The build directory can be anywhere in your filesystem, usually outside the source tree. ROSE will take substantially less time to build if the build tree is a local disk instead of NFS.
 * With the current directory set to the top of the build tree (cd $ROSE_BLD), run "cmake" and give it the relative name (starting with "..", not "/") of the $ROSE_SRC directory. The "cmake" command also takes additional switches to specify the final ROSE installation directory, the locations of software dependencies, and other configuration options. You may also need to add directories to your LD_LIBRARY_PATH on Linux in order for cmake to find shared libraries that you've installed in non-standard places.
 
-~~~~
+```html
 cd $ROSE_BLD
 ROSE_SRC=../relative/path/to/the/rose/source/tree
 BOOST_ROOT=/path/to/my/boost/installation/directory
 export LD_LIBRARY_PATH="$BOOST_ROOT/lib:$LD_LIBRARY_PATH"
 cmake $ROSE_SRC -DCMAKE_INSTALL_PREFIX=$HOME/my-rose-installation -DBOOST_ROOT=$BOOST_ROOT
 make -j4
-~~~~
+```
 
 # Other notes
 
@@ -155,5 +156,4 @@ If you're interested in source code analysis or source-to-source translation, re
 This page is generated from $ROSE/docs/Rose/Installation/100_Installation.dox
 
 [**Collaboration diagram for installing ROSE**](http://rosecompiler.org/ROSE_HTML_Reference/group__software__dependencies.html)
-
 
