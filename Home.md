@@ -107,6 +107,21 @@ make rose-core -j32
 make install-core -j32
 ```
 
+### Problem when running ./build
+
+```
+checking for glibtool...
++ /usr/bin/libtoolize --force --copy --ltdl --automake
+libtoolize: `COPYING.LIB' not found in `/usr/share/libtool/libltdl'
+libtool error: you may need to install libtool development package
+```
+
+### Solution:
+
+```
+sudo yum install libtool-ltdl-devel
+```
+
 The following command lines show how to install rose-develop on Ubuntu 18.04 systems:
 
 ```son
