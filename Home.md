@@ -156,7 +156,7 @@ make -j4
 
 # Other notes
 
-If you encounter errors about downloading EDG binary tarballs, see [**Installing EDG**](http://rosecompiler.org/ROSE_HTML_Reference/group__installing__edg.html).
+If you encounter errors about downloading EDG binary tarballs, see [**Installing EDG**](https://github.com/AndrewXu22/rose/wiki/Install-EDG-Instructions).
 
 If you modify a ROSE header file then run "make -C $ROSE_BLD clean" before rebuilding if you're using GNU automake (not necessary for CMake).
 
