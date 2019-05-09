@@ -154,6 +154,14 @@ cmake $ROSE_SRC -DCMAKE_INSTALL_PREFIX=$HOME/my-rose-installation -DBOOST_ROOT=$
 make -j4
 ```
 
+# How to decide the number of processes to build ROSE
+```
+NUM_PROCESSORS="$(lscpu | grep "^CPU(s):" | grep -o -E '[0-9]+')"
+THREADS_PER_CORE="$(lscpu | grep "^Thread(s) per core:" | grep -o -E '[0-9]+')"
+CORE_NUMBERS=$(expr $NUM_PROCESSORS / $THREADS_PER_CORE)
+make -j${CORE_NUMBERS} 
+```
+
 # Other notes
 
 If you encounter errors about downloading EDG binary tarballs, see [**Installing EDG**](https://github.com/AndrewXu22/rose/wiki/Install-EDG-Instructions).
