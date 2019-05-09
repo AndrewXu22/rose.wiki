@@ -32,8 +32,8 @@ The EDG binary file name is calculated by hashing those parts of ROSE on which t
 
 **Step 6**: Replace the (probably empty) "EDG" directory with the new "roseBinaryEDG-*" directory from the tarball (`rm -rf EDG; mv the-roseBinaryEDG-big-long-directory-name EDG`).
 
-**Step 7**: Make sure that `ls EDG` shows a file named "libroseEDG.la", then run touch EDG/libroseEDG.la so that it has the current date.
+**Step 7**: Make sure that `ls EDG` shows a file named "libroseEDG.la", then run `touch EDG/libroseEDG.la` so that it has the current date.
 
-**Step 8**: The "touch" commands should have arranged things correctly. To test it, run make; echo $? in this src/frontend/CxxFrontend build directory and verify that the last line shows "0".
+**Step 8**: The "touch" commands should have arranged things correctly. To test it, run `make; echo $?` in this src/frontend/CxxFrontend build directory and verify that the last line shows "0".
 
 **Step 9**: Continue by following ROSE's main installation instructions after the "configure" or "cmake" step (i.e., you're likely at the step to run "make" in the top of the build tree).
