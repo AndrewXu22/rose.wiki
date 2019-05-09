@@ -17,7 +17,7 @@ libtool error: you may need to install libtool development package
 sudo yum install libtool-ltdl-devel
 ```
 
-## How to decide the number of processes to build ROSE
+# How to decide the number of processes to build ROSE
 ```
 NUM_PROCESSORS="$(lscpu | grep "^CPU(s):" | grep -o -E '[0-9]+')"
 THREADS_PER_CORE="$(lscpu | grep "^Thread(s) per core:" | grep -o -E '[0-9]+')"
