@@ -107,7 +107,7 @@ make rose-core -j32
 make install-core -j32
 ```
 
-### Problem when running ./build
+Problem when running ./build in RedHat 7:
 
 ```
 checking for glibtool...
@@ -116,7 +116,7 @@ libtoolize: `COPYING.LIB' not found in `/usr/share/libtool/libltdl'
 libtool error: you may need to install libtool development package
 ```
 
-### Solution:
+Solution for errors when running ./build in RedHat 7:
 
 ```
 sudo yum install libtool-ltdl-devel
